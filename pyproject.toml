@@ -42,7 +42,7 @@ dependencies = [
     # by stable litellm >=1.83.7. Proxy-server deps now live in the optional `server` extra.
     # GHSA-3cv6-jpf6-8222 (proxy-only SSRF/credential exfiltration; not reachable from the
     # client path) is unpatched in every line from 1.89 to 1.95.0, so the floor is 1.95.1.
-    "litellm>=1.95.1,<1.96.0",
+    "litellm>=1.95.1,<1.101.0",
     # Security floor constraints for transitive dependencies of the CORE (client) install.
     # These ensure users get patched versions even though these are not direct deps.
     # NOTE: floors that only applied to the litellm proxy SERVER (python-multipart,
@@ -135,7 +135,7 @@ dev = [
     "isort>=5.13.2,<6",
     "black>=26.3.1,<27",  # CVE-2026-32274
     "flake8>=7.1.1,<8",
-    "pylint>=3.3.1,<4",
+    "pylint>=3.3.1,<5",
     "mypy>=1.13.0,<2",
     "bandit>=1.7.10,<2",
 ]
